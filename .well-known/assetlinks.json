@@ -1,0 +1,12 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "pro.babasitaram.vault",
+      "sha256_cert_fingerprints": [
+        "AE:8A:15:D5:1E:0B:FB:7F:DF:34:E4:BC:B5:D7:A9:D0:3A:86:62:AA:D2:2C:A5:65:66:77:9E:BC:A3:89:9F:EB"
+      ]
+    }
+  }
+]
