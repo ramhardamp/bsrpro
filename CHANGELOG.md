@@ -9,7 +9,7 @@ Versioning follows [Semantic Versioning](https://semver.org/).
 
 ## Privacy Shield 9.6.13 – 9.7.7 (from the developer's build record, 2026-10-28)
 
-Dates of individual releases: TBD by developer. 9.2.5 – 9.6.12: not documented (TBD by developer).
+Dates of individual releases: not recorded. 9.2.5 – 9.6.12: not documented.
 
 ### 9.7.7
 - Privacy: New Tab saved-site logos no longer come from Google / DuckDuckGo (they received each saved site's domain); only the site's own `/favicon.ico`, otherwise a letter avatar.

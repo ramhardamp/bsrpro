@@ -3,24 +3,25 @@
 <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="description" content="BABASITARAM PRO — Ultimate Privacy Shield & Password Manager. Block ads, protect passwords, lock sites, focus mode, emergency burn." />
-    <meta name="keywords" content="BABASITARAM PRO, Password Manager, ad blocker, privacy, tracker blocker, site lock, focus mode, breach alert" />
+    <meta name="description" content="BABASITARAM PRO — Privacy Shield and BSRPRO Vault password manager. Block ads and trackers, keep passwords in a local encrypted vault, optional encrypted cloud backup." />
+    <meta name="keywords" content="BABASITARAM PRO, BSRPRO Vault, Password Manager, ad blocker, privacy, tracker blocker, focus mode, breach alert" />
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self' 'unsafe-inline'; script-src 'self' 'unsafe-inline'; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'; frame-ancestors 'none'" />
     <meta name="author" content="Vikram Singh Rajput" />
     <meta property="og:title" content="BABASITARAM PRO — Ultimate Privacy Shield & Password Manager" />
-    <meta property="og:description" content="Block ads, protect passwords, lock sites, focus mode, emergency burn." />
+    <meta property="og:description" content="Block ads and trackers, and keep passwords in a local encrypted vault. Optional encrypted cloud backup, off by default." />
     <meta property="og:type" content="website" />
-    <meta property="og:image" content="https://ramhardamp.github.io/babasitaram-pro/og-image.png" />
+    <meta property="og:image" content="https://ramhardamp.github.io/bsrpro/og-image.png" />
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
-    <meta property="og:url" content="https://ramhardamp.github.io/babasitaram-pro/" />
+    <meta property="og:url" content="https://ramhardamp.github.io/bsrpro/" />
     <meta property="og:site_name" content="BABASITARAM PRO" />
     <meta property="og:locale" content="hi_IN" />
     <meta name="twitter:card" content="summary_large_image" />
-    <meta name="twitter:image" content="https://ramhardamp.github.io/babasitaram-pro/og-image.png" />
+    <meta name="twitter:image" content="https://ramhardamp.github.io/bsrpro/og-image.png" />
     <meta name="twitter:title" content="BABASITARAM PRO — Ultimate Privacy Shield & Password Manager" />
-    <meta name="twitter:description" content="Block ads, protect passwords, lock sites, focus mode, emergency burn." />
+    <meta name="twitter:description" content="Block ads and trackers, and keep passwords in a local encrypted vault. Optional encrypted cloud backup, off by default." />
     <meta name="theme-color" content="#00d4ff" />
-    <link rel="canonical" href="https://ramhardamp.github.io/babasitaram-pro/" />
+    <link rel="canonical" href="https://ramhardamp.github.io/bsrpro/" />
     <link rel="icon" type="image/png" href="icon128.png" />
     <link rel="apple-touch-icon" href="icon192.png" />
     <link rel="manifest" href="manifest.json" />
@@ -984,11 +985,10 @@
             .hero { padding: 50px 0 40px; }
             .hero-stats { gap: 26px; }
             .v-divider { display: none; }
-            .visitor-banner .container { gap: 20px; }
-            .visitor-item .v-value { font-size: 16px; }
         }
 
         @media (max-width: 480px) {
+            .logo { font-size: 15px; letter-spacing: 1px; gap: 8px; }
             .hero-buttons { flex-direction: column; align-items: center; }
             .btn-primary, .btn-secondary { width: 100%; justify-content: center; }
             .screenshots-grid, .stats-grid, .extensions-grid, .features-grid, .privacy-grid, .install-steps { grid-template-columns: 1fr; }
@@ -1265,9 +1265,9 @@
             <div class="visitor-item">
                 <span class="v-icon">🚫</span>
                 <div class="v-text">
-                    <div class="v-label lang-hi active">डेटा कलेक्शन</div>
-                    <div class="v-label lang-en">Data Collection</div>
-                    <div class="v-value purple">Zero</div>
+                    <div class="v-label lang-hi active">Analytics</div>
+                    <div class="v-label lang-en">Analytics</div>
+                    <div class="v-value purple">None</div>
                 </div>
             </div>
         </div>
@@ -1289,8 +1289,8 @@
                 <span class="lang-hi active">अल्टीमेट<br /><span class="highlight">प्राइवेसी</span> &amp; <span class="highlight-gold">पासवर्ड</span> शील्ड</span>
                 <span class="lang-en">Ultimate<br /><span class="highlight">Privacy</span> &amp; <span class="highlight-gold">Password</span> Shield</span>
             </h1>
-            <p class="lang-hi active">बंडल्ड नियमों और EasyList, EasyPrivacy व uBlock Annoyances सूचियों से विज्ञापन और ट्रैकर्स ब्लॉक करें, अपने पासवर्ड सुरक्षित रखें, संवेदनशील साइटों को PIN से लॉक करें, और एक क्लिक में अपना डेटा साफ़ करें।</p>
-            <p class="lang-en">Block ads and trackers using bundled rules and the EasyList, EasyPrivacy and uBlock Annoyances lists, keep your passwords safe, lock sensitive sites with a PIN, and clear your data with one click.</p>
+            <p class="lang-hi active">बंडल्ड नियमों और EasyList, EasyPrivacy व uBlock Annoyances सूचियों से विज्ञापन और ट्रैकर्स ब्लॉक करें, अपने पासवर्ड लोकल एन्क्रिप्टेड vault में रखें और master password से vault खोलें (extension में 8-digit PIN भी)।</p>
+            <p class="lang-en">Block ads and trackers using bundled rules and the EasyList, EasyPrivacy and uBlock Annoyances lists, keep passwords in a local encrypted vault and unlock it with your master password (the extension also accepts an 8-digit PIN).</p>
             <div class="hero-buttons">
                 <a href="#apk" class="btn-primary" style="background: linear-gradient(135deg, #22c55e, #16a34a); color: #fff; box-shadow: 0 0 30px rgba(34,197,94,0.4);">📱 ऐप डाउनलोड करें</a>
                 <a href="#apk" class="btn-secondary" style="border-color: rgba(99,102,241,0.6); color: #a5b4fc;">📒 Digital Khata देखें</a>
@@ -1303,7 +1303,7 @@
                     <div class="hs-label lang-en">Filter Lists</div>
                 </div>
                 <div class="hero-stat">
-                    <div class="hs-num">5</div>
+                    <div class="hs-num">4</div>
                     <div class="hs-label lang-hi active">प्रोडक्ट्स</div>
                     <div class="hs-label lang-en">Products</div>
                 </div>
@@ -1314,8 +1314,8 @@
                 </div>
                 <div class="hero-stat">
                     <div class="hs-num">🔐</div>
-                    <div class="hs-label lang-hi active">PIN प्रोटेक्शन</div>
-                    <div class="hs-label lang-en">PIN Protection</div>
+                    <div class="hs-label lang-hi active">8-digit PIN (extension)</div>
+                    <div class="hs-label lang-en">8-digit PIN (extension)</div>
                 </div>
             </div>
         </div>
@@ -1333,6 +1333,8 @@
                 </h2>
                 <p class="lang-hi active">Password Manager और Digital Khata — मोबाइल के लिए डाउनलोड करें</p>
                 <p class="lang-en">Password Manager and Digital Khata — download for mobile</p>
+                <p class="lang-hi active" style="font-size:13px;margin-top:10px">Password Manager APK file: <code>BSRPRO-PM-VAULT-1.0.32-release-signed.apk</code> · 28,814,869 bytes · SHA-256 नीचे “Verify” में।</p>
+                <p class="lang-en" style="font-size:13px;margin-top:10px">Password Manager APK file: <code>BSRPRO-PM-VAULT-1.0.32-release-signed.apk</code> · 28,814,869 bytes · SHA-256 in “Verify” below.</p>
             </div>
 
             <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(340px, 1fr)); gap: 28px; max-width: 1100px; margin: 0 auto;">
@@ -1343,28 +1345,28 @@
                         <div class="ext-icon" style="filter: drop-shadow(0 0 15px rgba(34, 197, 94, 0.5));">📱</div>
                         <div class="ext-title">
                             <h3 style="font-size: 22px; color: #fff;">BSRPRO Password Manager App</h3>
-                            <div class="version" style="font-size: 13px; color: var(--green);">TBD by developer · GitHub Release</div>
+                            <div class="version" style="font-size: 13px; color: var(--green);">v1.0.32 (versionCode 65) · GitHub Release</div>
                         </div>
                         <span class="ext-badge new" style="background: linear-gradient(135deg, #22c55e, #16a34a); box-shadow: 0 0 15px rgba(34,197,94,0.5); font-size: 11px; padding: 5px 12px;">NEW</span>
                     </div>
                     <p class="ext-desc lang-hi active" style="font-size: 14px;">BSR PRO Password Manager की Latest Release।</p>
                     <p class="ext-desc lang-en" style="font-size: 14px;">Latest release of BSR PRO Password Manager.</p>
                     <ul class="ext-features" style="margin: 16px 0;">
-                        <li class="lang-hi active">🔐 Password Manager</li>
-                        <li class="lang-hi active">🚀 Fast &amp; Secure</li>
-                        <li class="lang-hi active">🔒 Proprietary — All Rights Reserved</li>
-                        <li class="lang-en">🔐 Password Manager</li>
-                        <li class="lang-en">🚀 Fast &amp; Secure</li>
-                        <li class="lang-en">🔒 Proprietary — All Rights Reserved</li>
+                        <li class="lang-hi active">🔐 Master password से vault unlock; optional fingerprint/face</li>
+                        <li class="lang-hi active">⌨️ Android autofill, TOTP (QR scan), notes, cards, files</li>
+                        <li class="lang-hi active">☁️ Optional encrypted cloud backup (default बंद)</li>
+                        <li class="lang-en">🔐 Vault unlock with master password; optional fingerprint/face</li>
+                        <li class="lang-en">⌨️ Android autofill, TOTP (QR scan), notes, cards, files</li>
+                        <li class="lang-en">☁️ Optional encrypted cloud backup (off by default)</li>
                     </ul>
                     <div class="ext-stats" style="margin: 16px 0; border-color: rgba(34, 197, 94, 0.3);">
                         <div class="ext-stat"><div class="num" style="color: var(--green);">Free</div><div class="lbl">Price</div></div>
                         <div class="ext-stat"><div class="num" style="color: var(--green);">All Rights Reserved</div><div class="lbl">License</div></div>
-                        <div class="ext-stat"><div class="num" style="color: var(--green);">TBD by developer</div><div class="lbl">Version</div></div>
+                        <div class="ext-stat"><div class="num" style="color: var(--green);">1.0.32</div><div class="lbl">Version</div></div>
                     </div>
                     <div class="ext-actions" style="grid-template-columns: 1fr 1fr; gap: 10px;">
-                        <a href="https://github.com/ramhardamp/bsrpro/releases/download/v5.45.36/BSRPRO-PM-VAULT-V1.0.32.apk" download class="ext-btn primary" style="background: linear-gradient(135deg, #22c55e, #16a34a); color: #fff; box-shadow: 0 0 20px rgba(34,197,94,0.4); font-size: 14px; padding: 14px;">⬇️ Download APK</a>
-                        <a href="https://github.com/ramhardamp/bsrpro/releases/tag/V5.45.36" target="_blank" rel="noopener" class="ext-btn gold" style="font-size: 14px; padding: 14px;">📄 Release Notes</a>
+                        <a href="https://github.com/ramhardamp/bsrpro/releases/tag/v5.45.36" target="_blank" rel="noopener noreferrer" class="ext-btn primary" style="background: linear-gradient(135deg, #22c55e, #16a34a); color: #fff; box-shadow: 0 0 20px rgba(34,197,94,0.4); font-size: 14px; padding: 14px;">⬇️ Download APK (release)</a>
+                        <a href="https://github.com/ramhardamp/bsrpro/releases/tag/v5.45.36" target="_blank" rel="noopener noreferrer" class="ext-btn gold" style="font-size: 14px; padding: 14px;">📄 Release Notes</a>
                     </div>
                 </div>
 
@@ -1374,7 +1376,7 @@
                         <div class="ext-icon" style="filter: drop-shadow(0 0 15px rgba(99, 102, 241, 0.55));">📒</div>
                         <div class="ext-title">
                             <h3 style="font-size: 22px; color: #fff;">BSRPRO Digital Khata App</h3>
-                            <div class="version" style="font-size: 13px; color: #a5b4fc;">TBD by developer · GitHub Release</div>
+                            <div class="version" style="font-size: 13px; color: #a5b4fc;">V19.9.6 · GitHub Release</div>
                         </div>
                         <span class="ext-badge new" style="background: linear-gradient(135deg, #6366f1, #8b5cf6); box-shadow: 0 0 15px rgba(99,102,241,0.55); font-size: 11px; padding: 5px 12px;">NEW</span>
                     </div>
@@ -1395,11 +1397,11 @@
                     <div class="ext-stats" style="margin: 16px 0; border-color: rgba(99, 102, 241, 0.3);">
                         <div class="ext-stat"><div class="num" style="color: #a5b4fc;">New</div><div class="lbl">Release</div></div>
                         <div class="ext-stat"><div class="num" style="color: #a5b4fc;">Offline</div><div class="lbl">Ready</div></div>
-                        <div class="ext-stat"><div class="num" style="color: #a5b4fc;">TBD by developer</div><div class="lbl">Version</div></div>
+                        <div class="ext-stat"><div class="num" style="color: #a5b4fc;">V19.9.6</div><div class="lbl">Version</div></div>
                     </div>
                     <div class="ext-actions" style="grid-template-columns: 1fr 1fr; gap: 10px;">
                         <a href="https://github.com/ramhardamp/bsrpro/releases/download/V19.9.6/BSRPRO-DigitalKhata.apk" download class="ext-btn primary" style="background: linear-gradient(135deg, #6366f1, #8b5cf6); color: #fff; box-shadow: 0 0 20px rgba(99,102,241,0.4); font-size: 14px; padding: 14px;">⬇️ Download APK</a>
-                        <a href="https://github.com/ramhardamp/bsrpro/releases#release-V19.9.6" target="_blank" rel="noopener" class="ext-btn gold" style="font-size: 14px; padding: 14px;">📄 Release Notes</a>
+                        <a href="https://github.com/ramhardamp/bsrpro/releases#release-V19.9.6" target="_blank" rel="noopener noreferrer" class="ext-btn gold" style="font-size: 14px; padding: 14px;">📄 Release Notes</a>
                     </div>
                 </div>
 
@@ -1435,8 +1437,8 @@
                     <tbody style="font-family: var(--mono);">
                         <tr style="border-bottom: 1px solid var(--border);">
                             <td style="padding: 14px 10px; font-weight: 700;">🛡️ BABASITARAM PRO — Ultimate Privacy Shield</td>
-                            <td style="text-align: center; padding: 14px 10px;">🦊 Firefox · 🟦 Edge · 🌐 Chrome</td>
-                            <td style="text-align: center; padding: 14px 10px; color: var(--gold); font-weight: 800;">TBD by developer</td>
+                            <td style="text-align: center; padding: 14px 10px;">🦊 Firefox · 🌐 Chrome</td>
+                            <td style="text-align: center; padding: 14px 10px; color: var(--gold); font-weight: 800;">v9.7.7</td>
                             <td style="text-align: right; padding: 14px 10px;"><span style="color: var(--green); font-weight: 700;">✅ Available</span></td>
                         </tr>
                         <tr style="border-bottom: 1px solid var(--border);">
@@ -1448,19 +1450,19 @@
                         <tr style="border-bottom: 1px solid var(--border);">
                             <td style="padding: 14px 10px; font-weight: 700;">📱 BSRPRO Password Manager App</td>
                             <td style="text-align: center; padding: 14px 10px;">📱 Android</td>
-                            <td style="text-align: center; padding: 14px 10px; color: var(--gold); font-weight: 800;">TBD by developer</td>
+                            <td style="text-align: center; padding: 14px 10px; color: var(--gold); font-weight: 800;">v1.0.32</td>
                             <td style="text-align: right; padding: 14px 10px;"><span style="color: var(--green); font-weight: 700;">✅ Available</span></td>
                         </tr>
                         <tr style="border-bottom: 1px solid var(--border);">
                             <td style="padding: 14px 10px; font-weight: 700;">📒 BSRPRO Digital Khata App</td>
                             <td style="text-align: center; padding: 14px 10px;">📱 Android</td>
-                            <td style="text-align: center; padding: 14px 10px; color: #a5b4fc; font-weight: 800;">TBD by developer</td>
+                            <td style="text-align: center; padding: 14px 10px; color: #a5b4fc; font-weight: 800;">V19.9.6</td>
                             <td style="text-align: right; padding: 14px 10px;"><span style="color: var(--green); font-weight: 700;">✅ Available</span></td>
                         </tr>
                         <tr>
                             <td style="padding: 14px 10px; font-weight: 700;">📍 Location Guard BSRPRO</td>
                             <td style="text-align: center; padding: 14px 10px;">🟦 Edge · 🌐 Chrome</td>
-                            <td style="text-align: center; padding: 14px 10px; color: #7dd3fc; font-weight: 800;">v1.2.1</td>
+                            <td style="text-align: center; padding: 14px 10px; color: #7dd3fc; font-weight: 800;">v1.2.2</td>
                             <td style="text-align: right; padding: 14px 10px;"><span style="color: var(--green); font-weight: 700;">✅ Available</span></td>
                         </tr>
                     </tbody>
@@ -1479,8 +1481,8 @@
                         </div>
                         <span class="ext-badge available">✅ Available</span>
                     </div>
-                    <p class="ext-desc lang-hi active">Firefox, Edge और Chrome के लिए Official Add-on — Native declarativeNetRequest Engine से Fast Ads/Trackers Blocking।</p>
-                    <p class="ext-desc lang-en">Official Add-on for Firefox, Edge, and Chrome — fast ads/trackers blocking with native declarativeNetRequest engine.</p>
+                    <p class="ext-desc lang-hi active">Firefox और Chrome के लिए Official Add-on — Native declarativeNetRequest Engine से Fast Ads/Trackers Blocking।</p>
+                    <p class="ext-desc lang-en">Official Add-on for Firefox and Chrome — fast ads/trackers blocking with native declarativeNetRequest engine.</p>
                     <ul class="ext-features">
                         <li class="lang-hi active">Bundled rules + EasyList + EasyPrivacy</li>
                         <li class="lang-hi active">🚨 Breach Alert (HIBP API)</li>
@@ -1492,14 +1494,13 @@
                         <li class="lang-en">📊 Weekly Report + Live Stats</li>
                     </ul>
                     <div class="ext-stats">
-                        <div class="ext-stat"><div class="num">850K+</div><div class="lbl">Installs</div></div>
-                        <div class="ext-stat"><div class="num">4.9★</div><div class="lbl">Rating</div></div>
-                        <div class="ext-stat"><div class="num">TBD by developer</div><div class="lbl">Version</div></div>
+                        <div class="ext-stat"><div class="num">Free</div><div class="lbl">Price</div></div>
+                        <div class="ext-stat"><div class="num">No</div><div class="lbl">Telemetry</div></div>
+                        <div class="ext-stat"><div class="num">v9.7.7</div><div class="lbl">Version</div></div>
                     </div>
                     <div class="ext-actions">
-                        <a href="https://addons.mozilla.org/en-US/firefox/addon/ultimateprivacyshield/" target="_blank" rel="noopener" class="ext-btn primary">🦊 Download for Firefox</a>
-                        <a href="https://microsoftedge.microsoft.com/addons/detail/0RDCK99NZNZ1" target="_blank" rel="noopener" class="ext-btn primary">🟦 Download for Edge</a>
-                        <a href="https://github.com/ramhardamp/bsrpro/releases/download/V9.7.7/BSRPRO-Privacy-Shield-v9.7.7-CHROME-STORE.zip" target="_blank" rel="noopener" download class="ext-btn gold">🌐 Download for Chrome</a>
+                        <a href="https://addons.mozilla.org/en-US/firefox/addon/ultimateprivacyshield/" target="_blank" rel="noopener noreferrer" class="ext-btn primary">🦊 Download for Firefox</a>
+                        <a href="https://github.com/ramhardamp/bsrpro/releases/download/V9.7.7/BSRPRO-Privacy-Shield-v9.7.7-CHROME-STORE.zip" target="_blank" rel="noopener noreferrer" download class="ext-btn gold">🌐 Download for Chrome</a>
                     </div>
                 </div>
 
@@ -1513,27 +1514,27 @@
                         </div>
                         <span class="ext-badge new">NEW</span>
                     </div>
-                    <p class="ext-desc lang-hi active">Firefox, Edge और Chrome के लिए Official Password Manager — PIN से साइटें लॉक करें, Vault में Sensitive Sites रखें।</p>
-                    <p class="ext-desc lang-en">Official Password Manager for Firefox, Edge, and Chrome — lock sites with PIN, keep sensitive sites in Vault.</p>
+                    <p class="ext-desc lang-hi active">Firefox, Edge और Chrome के लिए Password Manager — autofill और auto-submit, save/update prompt, built-in TOTP, notes, cards, files, import/export, encrypted backup, secure share और 8-digit PIN से vault unlock।</p>
+                    <p class="ext-desc lang-en">Password Manager for Firefox, Edge, and Chrome — autofill and auto-submit, save/update prompts, built-in TOTP, notes, cards, files, import/export, encrypted backup, secure share, and 8-digit PIN vault unlock.</p>
                     <ul class="ext-features">
-                        <li class="lang-hi active">🔒 Site Lock + 4-Digit PIN</li>
-                        <li class="lang-hi active">🗄️ Vault for Sensitive Sites</li>
-                        <li class="lang-hi active">🛡️ Fireproof Login Sessions</li>
-                        <li class="lang-hi active">🔑 Password Guard on Untrusted Sites</li>
-                        <li class="lang-en">🔒 Site Lock + 4-Digit PIN</li>
-                        <li class="lang-en">🗄️ Vault for Sensitive Sites</li>
-                        <li class="lang-en">🛡️ Fireproof Login Sessions</li>
-                        <li class="lang-en">🔑 Password Guard on Untrusted Sites</li>
+                        <li class="lang-hi active">🔐 Autofill + Auto-submit</li>
+                        <li class="lang-hi active">🔑 Save / Update prompts</li>
+                        <li class="lang-hi active">⏱️ Built-in TOTP (2FA)</li>
+                        <li class="lang-hi active">🗄️ Notes, Cards, Files + Encrypted backup</li>
+                        <li class="lang-en">🔐 Autofill + Auto-submit</li>
+                        <li class="lang-en">🔑 Save / Update prompts</li>
+                        <li class="lang-en">⏱️ Built-in TOTP (2FA)</li>
+                        <li class="lang-en">🗄️ Notes, Cards, Files + Encrypted backup</li>
                     </ul>
                     <div class="ext-stats">
-                        <div class="ext-stat"><div class="num">1.2M+</div><div class="lbl">Installs</div></div>
-                        <div class="ext-stat"><div class="num">4.9★</div><div class="lbl">Rating</div></div>
+                        <div class="ext-stat"><div class="num">Free</div><div class="lbl">Price</div></div>
+                        <div class="ext-stat"><div class="num">Local-first</div><div class="lbl">Storage</div></div>
                         <div class="ext-stat"><div class="num">V5.45.36</div><div class="lbl">Version</div></div>
                     </div>
                     <div class="ext-actions">
-                        <a href="https://addons.mozilla.org/en-US/firefox/addon/babasitaram-password-manager/" target="_blank" rel="noopener" class="ext-btn primary">🦊 Download for Firefox</a>
-                        <a href="https://microsoftedge.microsoft.com/addons/detail/babasrpropasswordmanag/imimklcoljjkcjbligbbicjepffjdbep" target="_blank" rel="noopener" class="ext-btn primary">🟦 Download for Edge</a>
-                        <a href="https://github.com/ramhardamp/bsrpro/releases/download/v5.45.36/BSRPRO-Password.Manager-V5.45.36.zip" target="_blank" rel="noopener" download class="ext-btn gold">🌐 Download for Chrome</a>
+                        <a href="https://addons.mozilla.org/en-US/firefox/addon/babasitaram-password-manager/" target="_blank" rel="noopener noreferrer" class="ext-btn primary">🦊 Download for Firefox</a>
+                        <a href="https://microsoftedge.microsoft.com/addons/detail/babasrpropasswordmanag/imimklcoljjkcjbligbbicjepffjdbep" target="_blank" rel="noopener noreferrer" class="ext-btn primary">🟦 Download for Edge</a>
+                        <a href="https://github.com/ramhardamp/bsrpro/releases/tag/v5.45.36" target="_blank" rel="noopener noreferrer" class="ext-btn gold">🌐 Chrome ZIP (release)</a>
                     </div>
                 </div>
 
@@ -1566,9 +1567,9 @@
                     </div>
                     <!-- UPDATED ORDER: Edge, Firefox (Soon), Chrome -->
                     <div class="ext-actions">
-                        <a href="https://microsoftedge.microsoft.com/addons/detail/location-guard-bsrpro/hjffafjahdabgalpfnjpbcbhbnhmjbcj" target="_blank" rel="noopener" class="ext-btn primary">🟦 Download for Edge</a>
+                        <a href="https://microsoftedge.microsoft.com/addons/detail/location-guard-bsrpro/hjffafjahdabgalpfnjpbcbhbnhmjbcj" target="_blank" rel="noopener noreferrer" class="ext-btn primary">🟦 Download for Edge</a>
                         <a href="#" class="ext-btn primary coming-soon-link" aria-disabled="true" title="Firefox release is not available yet">🦊 Firefox (Soon)</a>
-                        <a href="https://github.com/ramhardamp/bsrpro/releases/download/v1.2.2/location-guard-bsrpro-chrome-edge-v1.2.2.zip" target="_blank" rel="noopener" download class="ext-btn gold">🌐 Download for Chrome</a>
+                        <a href="https://github.com/ramhardamp/bsrpro/releases/download/v1.2.2/location-guard-bsrpro-chrome-edge-v1.2.2.zip" target="_blank" rel="noopener noreferrer" download class="ext-btn gold">🌐 Download for Chrome</a>
                     </div>
                 </div>
 
@@ -1581,7 +1582,7 @@
                         <div class="ext-icon">🐙</div>
                         <div class="ext-title">
                             <h3>BABASITARAM PRO Ultimate Privacy Shield</h3>
-                            <div class="version">TBD by developer · GitHub Release</div>
+                            <div class="version">v9.7.7 · GitHub Release</div>
                         </div>
                         <span class="ext-badge new">NEW</span>
                     </div>
@@ -1596,12 +1597,12 @@
                         <li class="lang-en">🐛 Bug Reports Welcome</li>
                     </ul>
                     <div class="ext-stats">
-                        <div class="ext-stat"><div class="num">500K+</div><div class="lbl">Clones</div></div>
-                        <div class="ext-stat"><div class="num">⭐ 3.2K</div><div class="lbl">Stars</div></div>
-                        <div class="ext-stat"><div class="num">TBD by developer</div><div class="lbl">Version</div></div>
+                        <div class="ext-stat"><div class="num">Free</div><div class="lbl">Price</div></div>
+                        <div class="ext-stat"><div class="num">Public</div><div class="lbl">Releases</div></div>
+                        <div class="ext-stat"><div class="num">v9.7.7</div><div class="lbl">Version</div></div>
                     </div>
                     <div class="ext-actions" style="grid-template-columns: 1fr;">
-                        <a href="https://github.com/ramhardamp/bsrpro/releases#release-V9.7.7" target="_blank" rel="noopener" class="ext-btn primary">🐙 BABASITARAM PRO Release</a>
+                        <a href="https://github.com/ramhardamp/bsrpro/releases#release-V9.7.7" target="_blank" rel="noopener noreferrer" class="ext-btn primary">🐙 BABASITARAM PRO Release</a>
                     </div>
                 </div>
 
@@ -1626,12 +1627,12 @@
                         <li class="lang-en">🐛 Bug Reports Welcome</li>
                     </ul>
                     <div class="ext-stats">
-                        <div class="ext-stat"><div class="num">500K+</div><div class="lbl">Clones</div></div>
-                        <div class="ext-stat"><div class="num">⭐ 3.2K</div><div class="lbl">Stars</div></div>
+                        <div class="ext-stat"><div class="num">Free</div><div class="lbl">Price</div></div>
+                        <div class="ext-stat"><div class="num">Public</div><div class="lbl">Releases</div></div>
                         <div class="ext-stat"><div class="num">V5.45.36</div><div class="lbl">Version</div></div>
                     </div>
                     <div class="ext-actions" style="grid-template-columns: 1fr;">
-                        <a href="https://github.com/ramhardamp/bsrpro/releases#release-V5.45.36" target="_blank" rel="noopener" class="ext-btn primary">🔐 Password Manager Release</a>
+                        <a href="https://github.com/ramhardamp/bsrpro/releases#release-V5.45.36" target="_blank" rel="noopener noreferrer" class="ext-btn primary">🔐 Password Manager Release</a>
                     </div>
                 </div>
 
@@ -1661,7 +1662,7 @@
                         <div class="ext-stat"><div class="num">v1.2.2</div><div class="lbl">Version</div></div>
                     </div>
                     <div class="ext-actions" style="grid-template-columns: 1fr;">
-                        <a href="https://github.com/ramhardamp/bsrpro/releases/tag/v1.2.2" target="_blank" rel="noopener" class="ext-btn primary">📍 Location Guard Release</a>
+                        <a href="https://github.com/ramhardamp/bsrpro/releases/tag/v1.2.2" target="_blank" rel="noopener noreferrer" class="ext-btn primary">📍 Location Guard Release</a>
                     </div>
                 </div>
 
@@ -1685,10 +1686,10 @@
             <div class="features-grid">
                 <div class="feature-card animate-on-scroll">
                     <div class="feature-icon">🔐</div>
-                    <h3 class="lang-hi active">पासवर्ड प्रोटेक्शन</h3>
-                    <h3 class="lang-en">Password Protection</h3>
-                    <p class="lang-hi active">Untrusted Sites पर Password Input की निगरानी करता है और Lock Screen दिखाता है।</p>
-                    <p class="lang-en">Monitors password input on untrusted sites and shows a lock screen warning.</p>
+                    <h3 class="lang-hi active">पासवर्ड गार्ड (Shield)</h3>
+                    <h3 class="lang-en">Password Guard (Shield)</h3>
+                    <p class="lang-hi active">Privacy Shield untrusted sites पर password input देखता है और warning दिखाता है। यह Password Manager का हिस्सा नहीं है।</p>
+                    <p class="lang-en">Privacy Shield watches password input on untrusted sites and shows a warning. This is not part of the Password Manager.</p>
                 </div>
                 <div class="feature-card animate-on-scroll">
                     <div class="feature-icon">🛡️</div>
@@ -1699,10 +1700,10 @@
                 </div>
                 <div class="feature-card animate-on-scroll">
                     <div class="feature-icon">🔒</div>
-                    <h3 class="lang-hi active">साइट लॉक और वॉल्ट</h3>
-                    <h3 class="lang-en">Site Lock &amp; Vault</h3>
-                    <p class="lang-hi active">4-Digit PIN से Sites को Lock करें। Vault में Sensitive Sites रखें।</p>
-                    <p class="lang-en">Lock sites with a 4-digit PIN. Keep sensitive sites in Vault.</p>
+                    <h3 class="lang-hi active">Vault unlock</h3>
+                    <h3 class="lang-en">Vault Unlock</h3>
+                    <p class="lang-hi active">Extension: master password, या 8-digit PIN (5 गलत tries पर 30 सेकंड रुकावट, 10 पर PIN मिट जाता है)। Android: master password, या optional fingerprint/face।</p>
+                    <p class="lang-en">Extension: master password, or an 8-digit PIN (5 wrong tries pause for 30 seconds; 10 wipe the PIN). Android: master password, or optional fingerprint/face.</p>
                 </div>
                 <div class="feature-card animate-on-scroll">
                     <div class="feature-icon">🎯</div>
@@ -1727,10 +1728,10 @@
                 </div>
                 <div class="feature-card animate-on-scroll">
                     <div class="feature-icon">🚨</div>
-                    <h3 class="lang-hi active">ब्रीच अलर्ट</h3>
-                    <h3 class="lang-en">Breach Alert</h3>
-                    <p class="lang-hi active">haveibeenpwned.com API से Email Breach Check करें।</p>
-                    <p class="lang-en">Check email breach using haveibeenpwned.com API.</p>
+                    <h3 class="lang-hi active">ब्रीच चेक</h3>
+                    <h3 class="lang-en">Breach Check</h3>
+                    <p class="lang-hi active">Password का SHA-1 hash बनाकर सिर्फ़ पहले 5 अक्षर api.pwnedpasswords.com को भेजता है; password कभी नहीं जाता।</p>
+                    <p class="lang-en">Hashes the password with SHA-1 and sends only the first 5 characters to api.pwnedpasswords.com; the password is never sent.</p>
                 </div>
                 <div class="feature-card animate-on-scroll">
                     <div class="feature-icon">🧩</div>
@@ -1762,11 +1763,58 @@
                 </div>
                 <div class="feature-card animate-on-scroll">
                     <div class="feature-icon">☁️</div>
-                    <h3 class="lang-hi active">क्लाउड सिंक</h3>
-                    <h3 class="lang-en">Cloud Sync</h3>
-                    <p class="lang-hi active">अपने Devices के बीच Settings Sync करें।</p>
-                    <p class="lang-en">Sync settings across your devices.</p>
+                    <h3 class="lang-hi active">एन्क्रिप्टेड क्लाउड बैकअप (वैकल्पिक)</h3>
+                    <h3 class="lang-en">Encrypted Cloud Backup (optional)</h3>
+                    <p class="lang-hi active">अपना vault devices के बीच sync करें; default बंद, email OTP से login।</p>
+                    <p class="lang-en">Sync your vault across devices; off by default, sign-in by email OTP.</p>
                 </div>
+            </div>
+
+            <!-- PASSWORD MANAGER: FEATURE TABLE BY PLATFORM (from the product code) -->
+            <div class="section-header animate-on-scroll" style="margin-top:70px">
+                <h2><span class="lang-hi active">🔐 Password Manager: <span class="gradient-text">कौन सी सुविधा कहाँ है</span></span><span class="lang-en">🔐 Password Manager: <span class="gradient-text">which feature is where</span></span></h2>
+                <p class="lang-hi active">यह सूची product code से बनाई है। एक platform पर मौजूद सुविधा दूसरे पर ज़रूरी नहीं है।</p>
+                <p class="lang-en">This list comes from the product code. A feature on one platform is not automatically on the other.</p>
+            </div>
+            <div class="animate-on-scroll" style="background: var(--bg-glass); border: 1px solid var(--border); border-radius: 16px; padding: 24px; overflow-x: auto;">
+                <table style="width:100%; border-collapse:collapse; font-size:14px; min-width:560px">
+                    <thead><tr style="border-bottom:2px solid var(--border)">
+                        <th style="text-align:left; padding:12px 10px; color:var(--accent); font-size:12px; text-transform:uppercase">Feature</th>
+                        <th style="text-align:center; padding:12px 10px; color:var(--accent); font-size:12px; text-transform:uppercase">Extension 5.45.36</th>
+                        <th style="text-align:center; padding:12px 10px; color:var(--accent); font-size:12px; text-transform:uppercase">Android 1.0.32</th>
+                    </tr></thead>
+                    <tbody>
+                        <tr style="border-bottom:1px solid var(--border)"><td style="padding:10px">Autofill on web pages</td><td style="text-align:center">✅</td><td style="text-align:center">Android Autofill service only</td></tr>
+                        <tr style="border-bottom:1px solid var(--border)"><td style="padding:10px">Auto-submit after autofill</td><td style="text-align:center">✅</td><td style="text-align:center">❌</td></tr>
+                        <tr style="border-bottom:1px solid var(--border)"><td style="padding:10px">Save / update password prompts</td><td style="text-align:center">✅</td><td style="text-align:center">❌</td></tr>
+                        <tr style="border-bottom:1px solid var(--border)"><td style="padding:10px">TOTP (2FA codes)</td><td style="text-align:center">✅</td><td style="text-align:center">✅ + QR scan</td></tr>
+                        <tr style="border-bottom:1px solid var(--border)"><td style="padding:10px">Logins, notes, cards, identities, files</td><td style="text-align:center">✅</td><td style="text-align:center">✅</td></tr>
+                        <tr style="border-bottom:1px solid var(--border)"><td style="padding:10px">Import / export</td><td style="text-align:center">✅</td><td style="text-align:center">✅</td></tr>
+                        <tr style="border-bottom:1px solid var(--border)"><td style="padding:10px">Encrypted backup file</td><td style="text-align:center">✅</td><td style="text-align:center">✅</td></tr>
+                        <tr style="border-bottom:1px solid var(--border)"><td style="padding:10px">Optional encrypted cloud backup</td><td style="text-align:center">✅</td><td style="text-align:center">✅</td></tr>
+                        <tr style="border-bottom:1px solid var(--border)"><td style="padding:10px">Secure share link</td><td style="text-align:center">✅</td><td style="text-align:center">✅</td></tr>
+                        <tr style="border-bottom:1px solid var(--border)"><td style="padding:10px">Emergency access</td><td style="text-align:center">✅</td><td style="text-align:center">✅</td></tr>
+                        <tr style="border-bottom:1px solid var(--border)"><td style="padding:10px">Recovery key</td><td style="text-align:center">❌</td><td style="text-align:center">✅</td></tr>
+                        <tr style="border-bottom:1px solid var(--border)"><td style="padding:10px">8-digit vault PIN</td><td style="text-align:center">✅</td><td style="text-align:center">❌ (Android has no vault PIN)</td></tr>
+                        <tr style="border-bottom:1px solid var(--border)"><td style="padding:10px">Biometric / device-credential unlock</td><td style="text-align:center">Windows Hello passkey on Chrome/Windows only</td><td style="text-align:center">✅ (optional)</td></tr>
+                        <tr style="border-bottom:1px solid var(--border)"><td style="padding:10px">Hidden vault</td><td style="text-align:center">❌</td><td style="text-align:center">✅</td></tr>
+                        <tr style="border-bottom:1px solid var(--border)"><td style="padding:10px">Quick Settings tile</td><td style="text-align:center">❌</td><td style="text-align:center">✅</td></tr>
+                        <tr style="border-bottom:1px solid var(--border)"><td style="padding:10px">Contacts import</td><td style="text-align:center">❌</td><td style="text-align:center">✅</td></tr>
+                        <tr><td style="padding:10px">Passkey storage (login passkeys)</td><td style="text-align:center">❌</td><td style="text-align:center">❌</td></tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <!-- WHAT IT DOES NOT DO YET -->
+            <div class="animate-on-scroll" style="margin-top:32px; background:rgba(255,140,0,0.06); border:1px solid rgba(255,140,0,0.4); border-radius:16px; padding:26px">
+                <h3 style="font-size:18px; margin-bottom:12px"><span class="lang-hi active">⚠️ Password Manager अभी ये काम नहीं करता</span><span class="lang-en">⚠️ What the Password Manager does not do yet</span></h3>
+                <ul style="list-style:none; color:var(--text-secondary); font-size:14px; line-height:1.9">
+                    <li>• <span class="lang-hi active">Chrome Web Store listing अभी नहीं है; Chrome पर ZIP Load unpacked से चलता है। ARM64 Windows पर Chrome का passkey सपोर्ट हर device पर नहीं है।</span><span class="lang-en">There is no Chrome Web Store listing yet; on Chrome you load the ZIP with Load unpacked. Chrome passkey quick unlock is not available on every ARM64 Windows device.</span></li>
+                    <li>• <span class="lang-hi active">Login passkeys store नहीं होते। Passkey सिर्फ़ extension के quick unlock में इस्तेमाल होता है (Chrome/Windows Hello)।</span><span class="lang-en">Login passkeys are not stored. A passkey is used only for the extension's quick unlock (Chrome/Windows Hello).</span></li>
+                    <li>• <span class="lang-hi active">Cloud metadata readable है (email, checksum, device id, entry count, app version, revision)। Server पुरानी encrypted copy दे या हटा दे, तो client सिर्फ़ warning दिखा सकता है; रोक नहीं सकता।</span><span class="lang-en">Cloud metadata is readable (email, checksum, device id, entry count, app version, revision). If a server serves an old encrypted copy or deletes it, the client can only warn; it cannot prevent it.</span></li>
+                    <li>• <span class="lang-hi active">Master password खो जाए और backup/recovery key न हो, तो vault खुल नहीं सकता। Android का recovery key extension में नहीं है।</span><span class="lang-en">If the master password is lost and there is no backup or recovery key, the vault cannot be opened. The Android recovery key does not exist in the extension.</span></li>
+                    <li>• <span class="lang-hi active">Auto-submit, save/update prompts और web autofill सिर्फ़ extension में हैं; Android app में नहीं।</span><span class="lang-en">Auto-submit, save/update prompts and web autofill exist only in the extension, not in the Android app.</span></li>
+                </ul>
             </div>
         </div>
     </section>
@@ -1795,7 +1843,7 @@
                         <div class="card-icon" style="filter: drop-shadow(0 0 10px rgba(0, 212, 255, 0.3));">🛡️</div>
                         <div class="card-title">
                             <h3>BABASITARAM PRO Ultimate Privacy Shield</h3>
-                            <div class="version">TBD by developer · All Platforms</div>
+                            <div class="version">v9.7.7 · Firefox &amp; Chrome</div>
                         </div>
                     </div>
                     <p class="card-desc">
@@ -1803,9 +1851,8 @@
                         <span class="lang-en">Block ads and trackers. Breach Alert, Focus Mode, Emergency Burn and more.</span>
                     </p>
                     <div class="card-actions">
-                        <a href="https://addons.mozilla.org/en-US/firefox/addon/ultimateprivacyshield/" target="_blank" rel="noopener" class="ext-btn primary">🦊 Download for Firefox</a>
-                        <a href="https://microsoftedge.microsoft.com/addons/detail/0RDCK99NZNZ1" target="_blank" rel="noopener" class="ext-btn primary">🟦 Download for Edge</a>
-                        <a href="https://github.com/ramhardamp/bsrpro/releases/download/V9.7.7/BSRPRO-Privacy-Shield-v9.7.7-CHROME-STORE.zip" target="_blank" rel="noopener" download class="ext-btn gold">🌐 Download for Chrome</a>
+                        <a href="https://addons.mozilla.org/en-US/firefox/addon/ultimateprivacyshield/" target="_blank" rel="noopener noreferrer" class="ext-btn primary">🦊 Download for Firefox</a>
+                        <a href="https://github.com/ramhardamp/bsrpro/releases/download/V9.7.7/BSRPRO-Privacy-Shield-v9.7.7-CHROME-STORE.zip" target="_blank" rel="noopener noreferrer" download class="ext-btn gold">🌐 Download for Chrome</a>
                     </div>
                 </div>
 
@@ -1820,13 +1867,13 @@
                         </div>
                     </div>
                     <p class="card-desc">
-                        <span class="lang-hi active">PIN से साइटें लॉक करें, Vault में Sensitive Sites रखें, Login Sessions को Fireproof करें।</span>
-                        <span class="lang-en">Lock sites with PIN, keep sensitive sites in Vault, Fireproof your login sessions.</span>
+                        <span class="lang-hi active">Logins autofill करें, save/update prompt पाएँ, TOTP/notes/cards/files रखें, और extension में 8-digit PIN से vault खोलें।</span>
+                        <span class="lang-en">Autofill logins, get save/update prompts, keep TOTP/notes/cards/files, and unlock the vault with an 8-digit PIN in the extension.</span>
                     </p>
                     <div class="card-actions">
-                        <a href="https://addons.mozilla.org/en-US/firefox/addon/babasitaram-password-manager/" target="_blank" rel="noopener" class="ext-btn primary">🦊 Download for Firefox</a>
-                        <a href="https://microsoftedge.microsoft.com/addons/detail/babasrpropasswordmanag/imimklcoljjkcjbligbbicjepffjdbep" target="_blank" rel="noopener" class="ext-btn primary">🟦 Download for Edge</a>
-                        <a href="https://github.com/ramhardamp/bsrpro/releases/download/v5.45.36/BSRPRO-Password.Manager-V5.45.36.zip" target="_blank" rel="noopener" download class="ext-btn gold">🌐 Download for Chrome</a>
+                        <a href="https://addons.mozilla.org/en-US/firefox/addon/babasitaram-password-manager/" target="_blank" rel="noopener noreferrer" class="ext-btn primary">🦊 Download for Firefox</a>
+                        <a href="https://microsoftedge.microsoft.com/addons/detail/babasrpropasswordmanag/imimklcoljjkcjbligbbicjepffjdbep" target="_blank" rel="noopener noreferrer" class="ext-btn primary">🟦 Download for Edge</a>
+                        <a href="https://github.com/ramhardamp/bsrpro/releases/tag/v5.45.36" target="_blank" rel="noopener noreferrer" class="ext-btn gold">🌐 Chrome ZIP (release)</a>
                     </div>
                 </div>
 
@@ -1837,7 +1884,7 @@
                         <div class="card-icon" style="filter: drop-shadow(0 0 10px rgba(56, 189, 248, 0.35));">📍</div>
                         <div class="card-title">
                             <h3>Location Guard BSRPRO</h3>
-                            <div class="version">v1.2.1 · Edge &amp; Chrome</div>
+                            <div class="version">v1.2.2 · Edge &amp; Chrome</div>
                         </div>
                     </div>
                     <p class="card-desc">
@@ -1846,9 +1893,9 @@
                     </p>
                     <!-- UPDATED ORDER: Edge, Firefox (Soon), Chrome -->
                     <div class="card-actions">
-                        <a href="https://microsoftedge.microsoft.com/addons/detail/location-guard-bsrpro/hjffafjahdabgalpfnjpbcbhbnhmjbcj" target="_blank" rel="noopener" class="ext-btn primary">🟦 Download for Edge</a>
-                        <a href="#" target="_blank" rel="noopener" class="ext-btn primary" style="opacity: 0.7; cursor: not-allowed;">🦊 Firefox (Soon)</a>
-                        <a href="https://github.com/ramhardamp/bsrpro/releases/download/v1.2.1/location-guard-bsrpro-chrome-edge-v1.2.2.zip" target="_blank" rel="noopener" download class="ext-btn gold">🌐 Download for Chrome</a>
+                        <a href="https://microsoftedge.microsoft.com/addons/detail/location-guard-bsrpro/hjffafjahdabgalpfnjpbcbhbnhmjbcj" target="_blank" rel="noopener noreferrer" class="ext-btn primary">🟦 Download for Edge</a>
+                        <a href="#" target="_blank" rel="noopener noreferrer" class="ext-btn primary" style="opacity: 0.7; cursor: not-allowed;">🦊 Firefox (Soon)</a>
+                        <a href="https://github.com/ramhardamp/bsrpro/releases/download/v1.2.2/location-guard-bsrpro-chrome-edge-v1.2.2.zip" target="_blank" rel="noopener noreferrer" download class="ext-btn gold">🌐 Download for Chrome</a>
                     </div>
                 </div>
 
@@ -1898,7 +1945,7 @@
                 <!-- Downloads Row -->
                 <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 12px; margin-bottom: 24px;">
                     <a href="https://github.com/ramhardamp/bsrpro/releases/download/V9.7.7/BSRPRO-Privacy-Shield-v9.7.7-CHROME-STORE.zip" download class="ext-btn gold" style="padding: 12px; font-size: 13px;">🛡️ Privacy Shield ZIP</a>
-                    <a href="https://github.com/ramhardamp/bsrpro/releases/download/v5.45.36/BSRPRO-Password.Manager-V5.45.36.zip" download class="ext-btn gold" style="padding: 12px; font-size: 13px;">🔐 Password Manager ZIP</a>
+                    <a href="https://github.com/ramhardamp/bsrpro/releases/tag/v5.45.36" target="_blank" rel="noopener noreferrer" class="ext-btn gold" style="padding: 12px; font-size: 13px;">🔐 Password Manager ZIP (release)</a>
                     <a href="https://github.com/ramhardamp/bsrpro/releases/download/v1.2.2/location-guard-bsrpro-chrome-edge-v1.2.2.zip" download class="ext-btn gold" style="padding: 12px; font-size: 13px;">📍 Location Guard ZIP</a>
                 </div>
 
@@ -1953,7 +2000,7 @@
                 </div>
                 <div class="stat-box animate-on-scroll">
                     <div class="stat-icon">🧩</div>
-                    <div class="stat-value">5</div>
+                    <div class="stat-value">4</div>
                     <div class="stat-label lang-hi active">प्रोडक्ट्स</div>
                     <div class="stat-label lang-en">Products</div>
                     <div class="stat-sub lang-hi active">Shield · PM · Khata · Location Guard</div>
@@ -1969,10 +2016,10 @@
                 </div>
                 <div class="stat-box animate-on-scroll">
                     <div class="stat-icon">🔓</div>
-                    <div class="stat-value gold">100%</div>
+                    <div class="stat-value gold" style="font-size:26px">Proprietary</div>
                     <div class="stat-label lang-hi active">लाइसेंस</div>
                     <div class="stat-label lang-en">License</div>
-                    <div class="stat-sub lang-hi active">Proprietary</div>
+                    <div class="stat-sub lang-hi active">All Rights Reserved</div>
                     <div class="stat-sub lang-en">All Rights Reserved</div>
                 </div>
             </div>
@@ -2018,7 +2065,13 @@
                 <div class="verify-card animate-on-scroll"><h3>2. Verify</h3><p class="lang-hi active">Release page पर दिया SHA-256 checksum अपनी file से मिलाएँ:</p><p class="lang-en">Compare the SHA-256 checksum on the Release page with your file:</p><code>sha256sum &lt;apk file name&gt;</code></div>
                 <div class="verify-card animate-on-scroll"><h3>3. Install</h3><p class="lang-hi active">Settings → “Install unknown apps” में अपना browser/file manager allow करें, फिर APK खोलें। इंस्टॉल के बाद permission वापस बंद कर दें।</p><p class="lang-en">Allow your browser/file manager under Settings → “Install unknown apps”, open the APK, then turn the permission off again.</p></div>
             </div>
-            <p class="verify-note"><span class="lang-hi active">🔐 सुरक्षा समस्या मिले तो <a href="https://github.com/ramhardamp/bsrpro/blob/main/SECURITY.md" target="_blank" rel="noopener">SECURITY.md</a> देखें।</span><span class="lang-en">🔐 Found a vulnerability? See <a href="https://github.com/ramhardamp/bsrpro/blob/main/SECURITY.md" target="_blank" rel="noopener">SECURITY.md</a>.</span></p>
+            <div class="verify-card animate-on-scroll" style="max-width:1000px;margin:20px auto 0"><h3>4. Hashes &amp; certificate</h3><p class="lang-hi active">ये ठीक वही files हैं जो release में होनी चाहिए। कोई hash न मिले तो file install या load न करें।</p><p class="lang-en">These are the exact files that must be on the release. If any hash does not match, do not install or load the file.</p><code>APK  BSRPRO-PM-VAULT-1.0.32-release-signed.apk  28,814,869 bytes
+sha256 a4bbaf15c02e8e309a3a1704b9390da4d4d9970cc0879cc9c46b2b6ada7c0637
+cert sha256 ae8a15d51e0bfb7fdf34e4bcb5d7a9d03a8662aad22ca56566779ebca3899feb</code><code>Chrome ZIP  BSRPRO-Chrome-5.45.36-dropfix.zip  709,933 bytes
+sha256 6156ef62d4dc36df82951201e850fdb0faf2c1aa95506d1bf0868e37c0cf1543</code><code>Firefox ZIP  BSRPRO-Firefox-5.45.36-dropfix.zip  709,279 bytes
+sha256 42fb5971c9710295494cb8bb659e2d5baf489b1dea834c74147cc8e961ffe36d</code></div>
+            <div class="verify-card animate-on-scroll" style="max-width:1000px;margin:20px auto 0"><h3>5. Commands</h3><p class="lang-hi active">Windows PowerShell, Linux/macOS और APK certificate की जाँच:</p><p class="lang-en">Windows PowerShell, Linux/macOS, and the APK certificate check:</p><code>PowerShell: Get-FileHash .\BSRPRO-PM-VAULT-1.0.32-release-signed.apk -Algorithm SHA256</code><code>Linux/macOS: sha256sum BSRPRO-PM-VAULT-1.0.32-release-signed.apk</code><code>apksigner verify --print-certs BSRPRO-PM-VAULT-1.0.32-release-signed.apk</code><p class="lang-hi active" style="margin-top:10px">apksigner Android SDK build-tools के साथ आता है। Certificate की SHA-256 ऊपर दी fingerprint से मिलनी चाहिए।</p><p class="lang-en" style="margin-top:10px">apksigner ships with the Android SDK build-tools. The certificate SHA-256 must match the fingerprint above.</p></div>
+            <p class="verify-note"><span class="lang-hi active">🔐 सुरक्षा समस्या मिले तो <a href="https://github.com/ramhardamp/bsrpro/blob/main/SECURITY.md" target="_blank" rel="noopener noreferrer">SECURITY.md</a> देखें।</span><span class="lang-en">🔐 Found a vulnerability? See <a href="https://github.com/ramhardamp/bsrpro/blob/main/SECURITY.md" target="_blank" rel="noopener noreferrer">SECURITY.md</a>.</span></p>
         </div>
     </section>
 
@@ -2032,23 +2085,23 @@
                     <span class="lang-hi active">🔐 प्राइवेसी <span class="gradient-text">बाय डिज़ाइन</span></span>
                     <span class="lang-en">🔐 Privacy <span class="gradient-text">by Design</span></span>
                 </h2>
-                <p class="lang-hi active">आपका डेटा आपके डिवाइस पर रहता है — हम इसे नहीं देखते।</p>
-                <p class="lang-en">Your data stays on your device — we never see it.</p>
+                <p class="lang-hi active">आपका vault आपके डिवाइस पर एन्क्रिप्टेड रहता है। Cloud Backup चालू करने पर सिर्फ़ एन्क्रिप्टेड vault और basic metadata Supabase को जाता है; हम master password या PIN नहीं देख सकते।</p>
+                <p class="lang-en">Your vault stays encrypted on your device. If you turn on Cloud Backup, only the encrypted vault and basic metadata go to Supabase; we cannot see your master password or PIN.</p>
             </div>
             <div class="privacy-grid">
                 <div class="privacy-item animate-on-scroll">
                     <div class="icon">💾</div>
                     <h4 class="lang-hi active">लोकल स्टोरेज</h4>
                     <h4 class="lang-en">Local Storage</h4>
-                    <p class="lang-hi active">सभी Settings, Whitelist, Vault, PIN locally chrome.storage.local में।</p>
-                    <p class="lang-en">All settings, whitelist, vault, PIN stored locally in chrome.storage.local.</p>
+                    <p class="lang-hi active">Extension: Settings, Whitelist, Vault और PIN locally chrome.storage.local में। Android: vault device पर encrypted file में; Cloud Backup default बंद।</p>
+                    <p class="lang-en">Extension: settings, whitelist, vault and PIN stay in chrome.storage.local. Android: the vault is an encrypted file on the device; Cloud Backup is off by default.</p>
                 </div>
                 <div class="privacy-item animate-on-scroll">
                     <div class="icon">🚫</div>
-                    <h4 class="lang-hi active">कोई डेटा कलेक्शन नहीं</h4>
-                    <h4 class="lang-en">No Data Collection</h4>
-                    <p class="lang-hi active">Privacy Shield और Password Manager: developer का कोई server आपके passwords, settings या browsing data नहीं पाता। Digital Khata अलग है: वह Firebase और EmailJS इस्तेमाल करता है (Privacy Policy देखें)।</p>
-                    <p class="lang-en">Privacy Shield and Password Manager: the developer runs no server that receives your passwords, settings or browsing data. Digital Khata is different: it uses Firebase and EmailJS (see the Privacy Policy).</p>
+                    <h4 class="lang-hi active">कोई Analytics नहीं</h4>
+                    <h4 class="lang-en">No Analytics</h4>
+                    <p class="lang-hi active">कोई analytics नहीं। Cloud Backup बंद हो तो Privacy Shield और Password Manager कोई vault data किसी server को नहीं भेजते। चालू करने पर सिर्फ़ encrypted vault और readable metadata (email, checksum, device id, entry count, app version) Supabase पर जाते हैं। Digital Khata अलग है (Firebase, EmailJS)।</p>
+                    <p class="lang-en">No analytics. With Cloud Backup off, Privacy Shield and the Password Manager send no vault data to any server. If you turn it on, only the encrypted vault and readable metadata (email, checksum, device id, entry count, app version) go to Supabase. Digital Khata is different (Firebase, EmailJS).</p>
                 </div>
                 <div class="privacy-item animate-on-scroll">
                     <div class="icon">🔗</div>
@@ -2061,8 +2114,15 @@
                     <div class="icon">📧</div>
                     <h4 class="lang-hi active">ब्रीच अलर्ट</h4>
                     <h4 class="lang-en">Breach Alert</h4>
-                    <p class="lang-hi active">केवल Typed Email haveibeenpwned.com को भेजा जाता है — हमें नहीं।</p>
-                    <p class="lang-en">Only typed email sent to haveibeenpwned.com — never to us.</p>
+                    <p class="lang-hi active">Breach check password के SHA-1 hash के पहले 5 characters भेजता है — password या email हमें नहीं जाता।</p>
+                    <p class="lang-en">The breach check sends a 5-character hash prefix — never the password or your email to us.</p>
+                </div>
+                <div class="privacy-item animate-on-scroll">
+                    <div class="icon">🔑</div>
+                    <h4 class="lang-hi active">Android Permissions</h4>
+                    <h4 class="lang-en">Android Permissions</h4>
+                    <p class="lang-hi active">Camera सिर्फ़ 2FA QR scan के लिए (image memory में, save नहीं). Contacts सिर्फ़ Contacts Import के लिए. Internet सिर्फ़ optional breach check और optional Cloud Backup के लिए.</p>
+                    <p class="lang-en">Camera is used only for 2FA QR scan (image kept in memory, not saved). Contacts only for Contacts Import. Internet only for the optional breach check and optional Cloud Backup.</p>
                 </div>
             </div>
         </div>
@@ -2085,8 +2145,8 @@
                     <p class="dev-role"><span class="lang-hi active">संस्थापक, डेवलपर और मेंटेनर — BABASITARAM PRO</span><span class="lang-en">Founder, Developer &amp; Maintainer — BABASITARAM PRO</span></p>
                     <div class="dev-actions">
                         <a class="ext-btn primary" href="mailto:babasitarampro@gmail.com">✉️ babasitarampro@gmail.com</a>
-                        <a class="ext-btn gold" href="https://github.com/ramhardamp/bsrpro/issues" target="_blank" rel="noopener">🐛 Report an Issue</a>
-                        <a class="ext-btn primary github-btn" href="https://github.com/ramhardamp/bsrpro" target="_blank" rel="noopener">🐙 GitHub</a>
+                        <a class="ext-btn gold" href="https://github.com/ramhardamp/bsrpro/issues" target="_blank" rel="noopener noreferrer">🐛 Report an Issue</a>
+                        <a class="ext-btn primary github-btn" href="https://github.com/ramhardamp/bsrpro" target="_blank" rel="noopener noreferrer">🐙 GitHub</a>
                     </div>
                 </div>
             </div>
@@ -2143,15 +2203,15 @@
                 <details class="faq-item">
                     <summary><span class="lang-hi active">Passwords कहाँ store होते हैं?</span><span class="lang-en">Where are passwords stored?</span></summary>
                     <div class="faq-answer">
-                        <span class="lang-hi active">Password Manager आपका vault आपके device पर रखता है; app इसे किसी server पर upload नहीं करता। Extension की storage encryption का विवरण: TBD by developer। Android app (देखे गए source के अनुसार, version TBD by developer): AES-256-GCM, master password से PBKDF2-HMAC-SHA256 (600,000 iterations) द्वारा बनी key।</span>
-                        <span class="lang-en">The Password Manager keeps your vault on your device; the app does not upload it to any server. Extension storage encryption details: TBD by developer. Android app (per the source reviewed, version TBD by developer): AES-256-GCM, key derived from your master password with PBKDF2-HMAC-SHA256 (600,000 iterations).</span>
+                        <span class="lang-hi active">Password Manager आपका vault आपके device पर रखता है। Cloud Backup default में बंद है; चालू करने पर vault पहले device पर एन्क्रिप्ट होता है, फिर Supabase पर जाता है। Extension और Android app दोनों: AES-256-GCM, master password से PBKDF2-HMAC-SHA256 (600,000 iterations) द्वारा बनी key। Android app v1.0.32, extension v5.45.36।</span>
+                        <span class="lang-en">The Password Manager keeps your vault on your device. Cloud Backup is off by default; when you enable it, the vault is encrypted on your device first, then sent to Supabase. Extension and Android app: AES-256-GCM, key derived from your master password with PBKDF2-HMAC-SHA256 (600,000 iterations). Android app v1.0.32, extension v5.45.36.</span>
                     </div>
                 </details>
                 <details class="faq-item">
                     <summary><span class="lang-hi active">क्या ये Chrome पर भी काम करता है?</span><span class="lang-en">Does this work on Chrome too?</span></summary>
                     <div class="faq-answer">
-                        <span class="lang-hi active">हाँ। Extension GitHub Releases से manually install किया जा सकता है (Load Unpacked / drag-and-drop)। Store links: TBD by developer।</span>
-                        <span class="lang-en">Yes. It can be manually installed on Chrome via GitHub Releases (Load Unpacked). Store links: TBD by developer.</span>
+                        <span class="lang-hi active">हाँ। Chrome Web Store listing अभी नहीं है; GitHub Release की ZIP फ़ाइल Load Unpacked से install होती है। Firefox और Edge के store links ऊपर दिए हैं।</span>
+                        <span class="lang-en">Yes. There is no Chrome Web Store listing yet; install the GitHub Release ZIP with Load Unpacked. Firefox and Edge store links are on this page.</span>
                     </div>
                 </details>
                 <details class="faq-item">
@@ -2167,7 +2227,7 @@
                         <span class="lang-hi active">GitHub पर Issue खोलें या नीचे दिए email पर संपर्क करें।</span>
                         <span class="lang-en">Open an issue on GitHub or reach out via the email below.</span>
                         <br /><br />
-                        <a href="https://github.com/ramhardamp/bsrpro/issues" target="_blank" rel="noopener" style="color: var(--accent, #00d4ff); font-weight: 600;">→ github.com/ramhardamp/bsrpro/issues</a>
+                        <a href="https://github.com/ramhardamp/bsrpro/issues" target="_blank" rel="noopener noreferrer" style="color: var(--accent, #00d4ff); font-weight: 600;">→ github.com/ramhardamp/bsrpro/issues</a>
                     </div>
                 </details>
             </div>
@@ -2196,27 +2256,26 @@
                 </div>
                 <nav class="footer-col" aria-label="Products"><h4>Products</h4>
                     <a href="#apk">Android App</a>
-                    <a href="https://addons.mozilla.org/en-US/firefox/addon/ultimateprivacyshield/" target="_blank" rel="noopener">Firefox Add-on</a>
-                    <a href="https://microsoftedge.microsoft.com/addons/detail/0RDCK99NZNZ1" target="_blank" rel="noopener">Edge Add-on</a>
-                    <a href="https://microsoftedge.microsoft.com/addons/detail/location-guard-bsrpro/hjffafjahdabgalpfnjpbcbhbnhmjbcj" target="_blank" rel="noopener">Location Guard</a>
+                    <a href="https://addons.mozilla.org/en-US/firefox/addon/ultimateprivacyshield/" target="_blank" rel="noopener noreferrer">Firefox Add-on</a>
+                    <a href="https://microsoftedge.microsoft.com/addons/detail/location-guard-bsrpro/hjffafjahdabgalpfnjpbcbhbnhmjbcj" target="_blank" rel="noopener noreferrer">Location Guard</a>
                     <a href="#verify">Verify APK</a></nav>
                 <nav class="footer-col" aria-label="Resources"><h4>Resources</h4>
-                    <a href="https://github.com/ramhardamp/bsrpro" target="_blank" rel="noopener">GitHub</a>
-                    <a href="https://github.com/ramhardamp/bsrpro/releases" target="_blank" rel="noopener">Releases</a>
-                    <a href="https://github.com/ramhardamp/bsrpro/blob/main/CHANGELOG.md" target="_blank" rel="noopener">Changelog</a>
+                    <a href="https://github.com/ramhardamp/bsrpro" target="_blank" rel="noopener noreferrer">GitHub</a>
+                    <a href="https://github.com/ramhardamp/bsrpro/releases" target="_blank" rel="noopener noreferrer">Releases</a>
+                    <a href="https://github.com/ramhardamp/bsrpro/blob/main/CHANGELOG.md" target="_blank" rel="noopener noreferrer">Changelog</a>
                     <a href="#faq">FAQ</a></nav>
                 <nav class="footer-col" aria-label="Legal"><h4>Legal</h4>
                     <a href="privacy.html">Privacy Policy</a>
                     <a href="terms.html">Terms &amp; Disclaimer</a>
-                    <a href="https://github.com/ramhardamp/bsrpro/blob/main/LICENSE" target="_blank" rel="noopener">License (All Rights Reserved)</a>
-                    <a href="https://github.com/ramhardamp/bsrpro/blob/main/SECURITY.md" target="_blank" rel="noopener">Security</a></nav>
+                    <a href="https://github.com/ramhardamp/bsrpro/blob/main/LICENSE" target="_blank" rel="noopener noreferrer">License (All Rights Reserved)</a>
+                    <a href="https://github.com/ramhardamp/bsrpro/blob/main/SECURITY.md" target="_blank" rel="noopener noreferrer">Security</a></nav>
                 <nav class="footer-col" aria-label="Contact"><h4>Contact</h4>
                     <a href="mailto:babasitarampro@gmail.com">babasitarampro@gmail.com</a>
-                    <a href="https://github.com/ramhardamp/bsrpro/issues" target="_blank" rel="noopener">Report an Issue</a>
+                    <a href="https://github.com/ramhardamp/bsrpro/issues" target="_blank" rel="noopener noreferrer">Report an Issue</a>
                     <a href="#contact">Vikram Singh Rajput</a></nav>
             </div>
             <div class="footer-legal">
-                <p>&copy; <span id="copyYear">2026</span> Vikram Singh Rajput. <span class="lang-hi active">BABASITARAM PRO नाम, लोगो और ब्रांडिंग के सर्वाधिकार सुरक्षित हैं। सॉफ़्टवेयर के सर्वाधिकार सुरक्षित हैं। <a href="https://github.com/ramhardamp/bsrpro/blob/main/LICENSE" target="_blank" rel="noopener">LICENSE</a> देखें।</span><span class="lang-en">The BABASITARAM PRO name, logo and branding are all rights reserved. The software is proprietary; all rights reserved. See the <a href="https://github.com/ramhardamp/bsrpro/blob/main/LICENSE" target="_blank" rel="noopener">LICENSE</a>.</span></p>
+                <p>&copy; <span id="copyYear">2026</span> Vikram Singh Rajput. <span class="lang-hi active">BABASITARAM PRO नाम, लोगो और ब्रांडिंग के सर्वाधिकार सुरक्षित हैं। सॉफ़्टवेयर के सर्वाधिकार सुरक्षित हैं। <a href="https://github.com/ramhardamp/bsrpro/blob/main/LICENSE" target="_blank" rel="noopener noreferrer">LICENSE</a> देखें।</span><span class="lang-en">The BABASITARAM PRO name, logo and branding are all rights reserved. The software is proprietary; all rights reserved. See the <a href="https://github.com/ramhardamp/bsrpro/blob/main/LICENSE" target="_blank" rel="noopener noreferrer">LICENSE</a>.</span></p>
                 <p class="lang-hi active">Firefox, Chrome, Edge, Android, Google Pay, PhonePe और Paytm अपने-अपने स्वामियों के ट्रेडमार्क हैं। इनसे हमारा कोई संबंध या समर्थन नहीं है। सॉफ़्टवेयर “जैसा है” के आधार पर, बिना किसी वारंटी के दिया गया है।</p>
                 <p class="lang-en">Firefox, Chrome, Edge, Android, Google Pay, PhonePe and Paytm are trademarks of their respective owners; we are not affiliated with or endorsed by them. Software is provided “as is”, without warranty of any kind.</p>
             </div>

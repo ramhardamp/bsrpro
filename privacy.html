@@ -4,6 +4,9 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Privacy Policy — BABASITARAM PRO</title>
+    <meta name="description" content="Privacy policy for BSRPRO Vault: local vault by default, optional encrypted cloud backup, what the server can see, and every Android permission with its reason.">
+    <link rel="canonical" href="https://ramhardamp.github.io/bsrpro/privacy.html">
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self' 'unsafe-inline'; script-src 'none'; object-src 'none'; base-uri 'self'; form-action 'self'; frame-ancestors 'none'">
     <style>
         :root {
             --bg-color: #0f172a;
@@ -39,10 +42,10 @@
         a { color: var(--accent); text-decoration: none; transition: 0.3s; }
         a:hover { text-decoration: underline; opacity: 0.8; }
         table { width: 100%; border-collapse: collapse; margin: 25px 0; background: rgba(0,0,0,0.2); border-radius: 8px; overflow: hidden; }
-        th, td { padding: 14px 16px; text-align: left; border-bottom: 1px solid var(--border); color: var(--text-main); }
+        th, td { padding: 14px 16px; text-align: left; border-bottom: 1px solid var(--border); color: var(--text-main); vertical-align: top; }
         th { background-color: var(--bg-color); font-weight: 600; color: var(--accent); }
         tr:last-child td { border-bottom: none; }
-        code { background-color: var(--bg-color); padding: 3px 6px; border-radius: 4px; font-family: monospace; color: #f472b6; border: 1px solid var(--border); }
+        code { background-color: var(--bg-color); padding: 3px 6px; border-radius: 4px; font-family: monospace; color: #f472b6; border: 1px solid var(--border); word-break: break-word; }
         .highlight { background-color: rgba(56, 189, 248, 0.1); padding: 20px; border-left: 5px solid var(--accent); border-radius: 4px; margin: 30px 0; font-weight: 600; color: var(--text-main); }
         hr { border: 0; height: 1px; background: var(--border); margin: 40px 0; }
     </style>
@@ -51,22 +54,22 @@
 
     <div class="container">
         <h1>Privacy Policy — BABASITARAM PRO</h1>
-        <p><strong>Last updated:</strong> 29 October 2026</p>
+        <p><strong>Last updated:</strong> 23 December 2026</p>
 
         <p><strong>Applies to:</strong></p>
         <ul>
             <li>BABASITARAM PRO — Ultimate Privacy Shield (build 9.7.7)</li>
-            <li>BABASITARAM PRO Password Manager</li>
-            <li>BABASITARAM PRO Android App (APK)</li>
+            <li>BABASITARAM PRO Password Manager (extension v5.45.36)</li>
+            <li>BABASITARAM PRO Android App (APK v1.0.32)</li>
             <li>BSRPRO Digital Khata — has its own data flow; see "Digital Khata" below</li>
         </ul>
         <p><strong>Developer:</strong> VIKRAM SINGH RAJPUT</p>
 
         <hr>
 
-        <h2>🔒 Our Commitment</h2>
-        <p><strong>For Privacy Shield and Password Manager, your core data is stored locally on your device. We offer an optional, end-to-end encrypted Cloud Backup feature (which is OFF by default). Digital Khata is different and uses online services; see the Digital Khata section below.</strong></p>
-        <p>All settings, preferences, and credentials are stored <strong>locally on your device</strong>. For browser extensions, this data is stored using built-in storage APIs (<code>chrome.storage.local</code>). <strong>For the Android App, your vault and passwords are encrypted locally on the device (AES-256-GCM, key derived from your master password with PBKDF2-HMAC-SHA256, 600,000 iterations).</strong> This data never leaves your device unless you explicitly export it or enable the optional Cloud Backup.</p>
+        <h2>🔒 Short version</h2>
+        <p><strong>The Password Manager vault is local by default, and Privacy Shield data stays local. Cloud Backup is optional and off by default. When you turn it on, the vault is encrypted on your device before upload, and the server cannot read it. Your master password never leaves your device.</strong></p>
+        <p>The extension stores its data with <code>chrome.storage.local</code>. The Android app keeps the vault as an encrypted file on the device (AES-256-GCM, key derived from your master password with PBKDF2-HMAC-SHA256, 600,000 iterations). Data leaves the device only when you export it, use secure share, turn on Cloud Backup, or run a breach check (only a 5-character hash prefix).</p>
 
         <p>We do <strong>not</strong> collect:</p>
         <ul>
@@ -76,7 +79,7 @@
             <li>❌ Cookies or readable credentials</li>
             <li>❌ Health, financial, or location data</li>
         </ul>
-        <p><strong>Privacy Shield and Password Manager: no account is required unless you choose to enable Cloud Backup. Digital Khata requires an account (Firebase Authentication).</strong></p>
+        <p><strong>Privacy Shield and the Password Manager need no account, unless you choose Cloud Backup. Digital Khata needs an account (Firebase Authentication).</strong></p>
 
         <hr>
 
@@ -89,55 +92,74 @@
                 <th>Purpose</th>
             </tr>
             <tr>
-                <td><strong>Settings & Preferences</strong></td>
-                <td>To remember your chosen configuration (ad blocker, HTTPS, etc.)</td>
+                <td><strong>Settings &amp; preferences</strong></td>
+                <td>To remember your chosen configuration (ad blocker, HTTPS, auto-lock, and so on)</td>
             </tr>
             <tr>
-                <td><strong>Whitelist / Fireproof Sites</strong></td>
+                <td><strong>Whitelist / fireproof sites (Privacy Shield)</strong></td>
                 <td>To protect specific sites from cleaning</td>
             </tr>
             <tr>
-                <td><strong>Vault Sites & Saved Credentials</strong></td>
-                <td>To autofill logins. Stored locally encrypted (Android: AES-256-GCM).</td>
+                <td><strong>Vault entries</strong> (logins, notes, cards, identities, files, TOTP)</td>
+                <td>To autofill logins and keep your records. Encrypted at rest.</td>
             </tr>
             <tr>
-                <td><strong>PIN (hashed) & Master Password</strong></td>
-                <td>To unlock the Vault — stored locally, <strong>never transmitted</strong>.</td>
+                <td><strong>Unlock data</strong></td>
+                <td>To unlock the vault. The master password is never stored in clear. The PIN is extension-only; the recovery key is Android-only. Local only, <strong>never transmitted</strong>. The PIN and the biometric copy are wrapped with AES-GCM or the Android Keystore.</td>
             </tr>
             <tr>
-                <td><strong>Activity Logs & Statistics</strong></td>
-                <td>To show recent activity and blocked trackers locally.</td>
+                <td><strong>Activity log and statistics</strong></td>
+                <td>To show recent activity and blocked trackers locally</td>
             </tr>
         </table>
 
         <hr>
 
-        <h2>☁️ Optional Cloud Backup (Encrypted)</h2>
-        <p>BSRPRO offers an optional Cloud Backup feature that allows you to sync your vault across multiple devices. <strong>This feature is strictly opt-in and off by default.</strong></p>
+        <h2>☁️ Optional Cloud Backup (encrypted)</h2>
+        <p>Cloud Backup is <strong>opt-in and off by default</strong> in both the extension and the Android app. It copies the same encrypted vault file to Supabase so that your other devices can fetch it.</p>
         <ul>
-            <li><strong>Zero-Knowledge Architecture:</strong> Your vault is encrypted locally on your device before it is uploaded. We use <strong>AES-256-GCM</strong> encryption. The server never sees your master password, PIN, or readable entries.</li>
-            <li><strong>What the server sees:</strong> Your email address, the encrypted (unreadable) vault blob, and basic metadata (upload time, file size).</li>
-            <li><strong>Authentication:</strong> We use an 8-digit OTP (One Time Password) sent to your email to securely verify your identity.</li>
-            <li><strong>Service Provider:</strong> We use <strong>Supabase</strong> for authentication and encrypted file storage.</li>
-            <li><strong>Data Deletion:</strong> Disabling Cloud Backup stops future syncs but does not automatically delete the existing backup from the server. To request permanent deletion of your cloud data, please email us at <strong>babasitarampro@gmail.com</strong>.</li>
+            <li><strong>Encryption before upload:</strong> AES-256-GCM with a key derived from your master password with PBKDF2-HMAC-SHA256, 600,000 iterations (old extension vaults used 310,000 or 100,000 and are upgraded when opened). The server receives ciphertext only.</li>
+            <li><strong>Your master password and PIN are never sent.</strong> The server therefore cannot read entry titles, usernames, passwords, notes or files.</li>
+            <li><strong>What the server can see (exact list from the code):</strong> your email address; the access token and user id that Supabase creates; the encrypted vault object at <code>&lt;user id&gt;/vault.r&lt;revision&gt;.&lt;time&gt;.&lt;random&gt;.bsrpro</code>; and readable metadata: <code>version</code>, <code>updatedAt</code>, <code>checksum</code> (SHA-256 of the ciphertext), <code>deviceId</code>, <code>entryCount</code>, <code>appVersion</code>, plus a sync <code>revision</code> and <code>updated_at</code> in the pointer table. A legacy <code>vault.meta.json</code> and a compatibility flag <code>compat.json</code> can also exist. None of this metadata is encrypted, so it shows the approximate vault size, entry count, app version, device id and change times.</li>
+            <li><strong>Protection against an old copy:</strong> every upload uses compare-and-swap on the revision, so a stale device cannot overwrite a newer vault. The client keeps a local chain of accepted revisions and checksums. The same revision with a different checksum, or a previously accepted checksum under a new revision, raises a "possible rollback" warning and freezes the highest revision seen. The app never deletes local data on this warning. Server-side deletion and replay by a hostile server cannot be fully prevented by the client; the warning is the limit of what the code does.</li>
+            <li><strong>Sign-in:</strong> an 8-digit one-time code sent to your email (Supabase OTP).</li>
+            <li><strong>Data deletion:</strong> turning Cloud Backup off stops future syncs but does not delete the stored copy. To request permanent deletion, email <strong>babasitarampro@gmail.com</strong> from the address you used.</li>
         </ul>
 
         <hr>
 
         <h2>🌐 Network Requests</h2>
-        <h3>1. Filter List Updates (Automatic)</h3>
-        <p>The extension downloads publicly published ad/tracker block-lists (EasyList, EasyPrivacy, uBlock Origin Annoyances) when it starts and on a timer. No personal data is sent.</p>
+        <h3>1. Filter list updates (Privacy Shield, automatic)</h3>
+        <p>Privacy Shield downloads publicly published block lists (EasyList, EasyPrivacy, uBlock Origin Annoyances) at start and on a timer. No personal data is sent.</p>
 
-        <h3>2. Cloud Backup (Optional)</h3>
-        <p>Only when you explicitly enable Cloud Backup, the app/extension will make requests to Supabase endpoints to send your email (for OTP) and upload/download the encrypted vault file.</p>
+        <h3>2. Cloud Backup (optional)</h3>
+        <p>Only when you turn Cloud Backup on, the app or extension sends requests to Supabase: your email (for the one-time code) and the encrypted vault object. Nothing else.</p>
 
-        <h3>3. Breach Check (Android & Extension)</h3>
-        <p>When enabled, it sends only the first 5 characters of a SHA-1 hash of a password to <code>api.pwnedpasswords.com/range/</code>. No other data is sent.</p>
+        <h3>3. Breach check (Android and extension)</h3>
+        <p>When you use it, only the first 5 characters of the SHA-1 hash of a password are sent to <code>api.pwnedpasswords.com/range/</code>. The response is a list of hash suffixes; the comparison happens on your device. The password itself is never sent. This feature is off until you open it.</p>
+
+        <hr>
+
+        <h2>🔑 Android Permissions</h2>
+        <p>The Android app declares eight permissions. Each one has a single reason:</p>
+        <table>
+            <tr><th>Permission</th><th>Reason</th></tr>
+            <tr><td><code>USE_BIOMETRIC</code></td><td>Optional quick unlock with fingerprint or face. It unlocks a copy of the master password that is wrapped by the Android Keystore.</td></tr>
+            <tr><td><code>USE_FINGERPRINT</code></td><td>Older Android versions need this name for the same biometric prompt.</td></tr>
+            <tr><td><code>VIBRATE</code></td><td>Short vibration feedback for notifications and lock events.</td></tr>
+            <tr><td><code>POST_NOTIFICATIONS</code></td><td>Local notifications only (for example backup or sync status). No push server is used.</td></tr>
+            <tr><td><code>INTERNET</code></td><td>Optional Cloud Backup, optional breach check, and opening help/support pages.</td></tr>
+            <tr><td><code>ACCESS_NETWORK_STATE</code></td><td>Checks whether the device is online before a Cloud Backup or breach-check request.</td></tr>
+            <tr><td><code>READ_CONTACTS</code></td><td>Used only when you open Contacts Import, to read a name and phone number that you choose.</td></tr>
+            <tr><td><code>CAMERA</code></td><td>Used only when you scan a 2FA QR code. The image is decoded in memory and is not saved.</td></tr>
+        </table>
+        <p>The app also offers an Autofill service and a Quick Settings tile. Both are off until you enable them in Android settings.</p>
+        <p>The browser extension needs access to the pages you visit so that it can fill logins. It reaches <code>*.supabase.co</code> only when you turn on Cloud Backup.</p>
 
         <hr>
 
         <h2>🔗 Third Parties</h2>
-        <p><strong>For Privacy Shield and Password Manager, we do not sell, rent, or share any readable data.</strong> The only third parties your device talks to are:</p>
+        <p><strong>For Privacy Shield and the Password Manager, we do not sell, rent, or share readable data.</strong> The only third parties your device talks to are:</p>
 
         <table>
             <tr>
@@ -147,31 +169,31 @@
             </tr>
             <tr>
                 <td>Supabase</td>
-                <td>Auth & Encrypted Vault Storage</td>
-                <td>Only when Cloud Backup is enabled</td>
+                <td>Sign-in and encrypted vault storage</td>
+                <td>Only when Cloud Backup is on</td>
             </tr>
             <tr>
-                <td>EasyList / uBlock</td>
-                <td>Filter list downloads</td>
-                <td>Automatically (periodic)</td>
+                <td>EasyList / uBlock lists</td>
+                <td>Filter list downloads (Privacy Shield only)</td>
+                <td>Automatically, on a timer</td>
             </tr>
             <tr>
-                <td>haveibeenpwned.com</td>
-                <td>Opened as a website only</td>
-                <td>Only when you click the button</td>
+                <td>api.pwnedpasswords.com</td>
+                <td>Breach check with a 5-character hash prefix</td>
+                <td>Only when you run a check</td>
             </tr>
         </table>
 
         <hr>
 
         <h2>📒 Digital Khata</h2>
-        <p>Digital Khata works differently. It uses online services (Firebase Authentication, Cloud Firestore, EmailJS) for shop details, customer records, and transaction emails. It is a separate module from the Password Manager.</p>
+        <p>Digital Khata works differently. It uses online services (Firebase Authentication, Cloud Firestore, EmailJS) for shop details, customer records, and transaction emails. It is a separate module from the Password Manager. No complete source review of Digital Khata exists, so this policy makes no claim about its code.</p>
 
         <hr>
 
         <h2>📝 Changes to This Policy</h2>
         <p>If this policy changes, the updated version will be included with the next update and posted to:</p>
-        <p><a href="https://github.com/ramhardamp/bsrpro" target="_blank">https://github.com/ramhardamp/bsrpro</a></p>
+        <p><a href="https://github.com/ramhardamp/bsrpro" target="_blank" rel="noopener noreferrer">https://github.com/ramhardamp/bsrpro</a></p>
 
         <hr>
 
@@ -179,7 +201,7 @@
         <p>Questions about this policy or data deletion requests:</p>
         <p>📧 <strong>babasitarampro@gmail.com</strong></p>
         <p><strong>Developer:</strong> VIKRAM SINGH RAJPUT<br>
-        <strong>GitHub:</strong> <a href="https://github.com/ramhardamp/bsrpro" target="_blank">https://github.com/ramhardamp/bsrpro</a></p>
+        <strong>GitHub:</strong> <a href="https://github.com/ramhardamp/bsrpro" target="_blank" rel="noopener noreferrer">https://github.com/ramhardamp/bsrpro</a></p>
 
         <hr>
 
@@ -191,15 +213,15 @@
             </tr>
             <tr>
                 <td>Do you collect my data?</td>
-                <td>❌ <strong>No</strong> (except email if you enable Cloud Backup)</td>
+                <td>❌ <strong>No analytics or telemetry.</strong> Your email is stored only if you turn on Cloud Backup.</td>
             </tr>
             <tr>
                 <td>Do you store my data on your servers?</td>
-                <td>⚠️ <strong>Only if you enable Optional Encrypted Cloud Backup</strong></td>
+                <td>⚠️ <strong>Only if you turn on optional Cloud Backup</strong></td>
             </tr>
             <tr>
                 <td>Can you read my passwords?</td>
-                <td>❌ <strong>Never. Cloud backups are end-to-end encrypted.</strong></td>
+                <td>❌ <strong>No. The vault is encrypted on your device before upload.</strong> Readable metadata is listed above.</td>
             </tr>
             <tr>
                 <td>Do you use analytics or telemetry?</td>
@@ -207,18 +229,18 @@
             </tr>
             <tr>
                 <td>Are my passwords encrypted?</td>
-                <td>✅ <strong>Yes (AES-256)</strong></td>
+                <td>✅ <strong>Yes: AES-256-GCM</strong></td>
             </tr>
             <tr>
                 <td>Can I delete my cloud data?</td>
-                <td>✅ <strong>Yes</strong> (Email us to request server deletion)</td>
+                <td>✅ <strong>Yes</strong> (email us to request server deletion)</td>
             </tr>
         </table>
 
         <hr>
 
         <div class="highlight">
-            BABASITARAM PRO is, and always will be, 100% free. No paywalls, no locked features, no telemetry, no tracking. Your privacy is the product — not you.
+            BABASITARAM PRO is free to use. There are no paywalls and no telemetry. The optional Cloud Backup is the only feature that stores data on a server, and it is off until you turn it on.
         </div>
     </div>
 

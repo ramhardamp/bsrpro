@@ -6,7 +6,7 @@ The source code of BABASITARAM PRO is kept in a **private repository**. This pub
 
 ## Report a bug or suggest an improvement
 - Use the **Issues** tab of this repository, or email [babasitarampro@gmail.com](mailto:babasitarampro@gmail.com).
-- Please include the product (Android app, Password Manager, Privacy Shield or Digital Khata), its version (TBD by developer: shown in the app/extension), and the steps to reproduce.
+- Please include the product (Android app, Password Manager, Privacy Shield or Digital Khata), its version (shown in the app or extension), and the steps to reproduce.
 - **Never post passwords, vault files, backups or screenshots that show secrets.**
 
 ## Security problems

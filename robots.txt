@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://ramhardamp.github.io/babasitaram-pro/sitemap.xml
+Sitemap: https://ramhardamp.github.io/bsrpro/sitemap.xml

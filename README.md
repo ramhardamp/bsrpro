@@ -10,7 +10,7 @@
 
 **Filter Lists · Vault · Focus Mode · Emergency Burn · Tab Isolation · Element Picker · Breach Alert**
 
-[📥 Android APK](#-android-app-apk) · [📥 Chrome Install](#-chrome-web-store) · [📥 Firefox Install](#-firefox-amo) · [🐛 Report Bug](https://github.com/ramhardamp/babasitaram-pro/issues) · [💡 Request Feature](https://github.com/ramhardamp/babasitaram-pro/issues)
+[📥 Android APK](#-android-app-apk) · [📥 Chrome Install](#-chrome-web-store) · [📥 Firefox Install](#-firefox-amo) · [🐛 Report Bug](https://github.com/ramhardamp/bsrpro/issues) · [💡 Request Feature](https://github.com/ramhardamp/bsrpro/issues)
 
 </div>
 
@@ -36,23 +36,26 @@ Most ad blockers stop at blocking ads. **BABASITARAM PRO** is a complete privacy
 ## ✨ Features
 
 <details>
-<summary><b>📱 Android App (v1.0.0) — New!</b></summary>
+<summary><b>📱 Android App (v1.0.32) — New!</b></summary>
 
-- **Password Manager on the go:** Access your secure vault from your Android device.
-- **Fast & Secure:** Built for performance and privacy.
+- **Local vault:** Logins, notes, cards, identities and files, encrypted with AES-256-GCM (PBKDF2-HMAC-SHA256, 600,000 iterations).
+- **Unlock:** Master password; optional fingerprint/face or device-PIN quick unlock through the Android Keystore.
+- **Autofill service, TOTP with QR scan, secure share, emergency access and a recovery key.**
+- **Optional encrypted cloud backup (Supabase), off by default.** Readable cloud metadata: email, checksum, device id, entry count, app version, revision.
 - **License:** Proprietary — All Rights Reserved.
-- **Lightweight:** Minimal impact on your device's resources.
 
 </details>
 
 <details>
-<summary><b>🔐 Password Manager (v5.13)</b></summary>
+<summary><b>🔐 Password Manager (v5.45.36)</b></summary>
 
-- **🔒 Site Lock + PIN Protection:** Lock any website behind a 4-digit PIN. Only you can open it.
-- **🗄️ Vault for Sensitive Sites:** Keep banking, email, and work portals in an extra-protected list.
-- **🛡️ Fireproof Login Sessions:** Keep your login cookies safe during cookie cleaning and emergency burn.
-- **🔑 Password Guard on Untrusted Sites:** Get a warning when you enter a password on an untrusted page.
-- **🔐 100% Local & Private:** All settings, PINs, and vault data are stored locally. No backend. No tracking.
+- **🔐 Encrypted vault:** Logins, notes, cards, identities, files and TOTP codes, encrypted with AES-256-GCM.
+- **⌨️ Autofill + auto-submit, save/update prompts:** Fill logins on web pages and get asked to save or update them.
+- **🔢 8-digit PIN quick unlock (extension only):** 5 wrong tries pause the PIN for 30 seconds; 10 wipe it. The master password always works.
+- **🤝 Secure share and emergency access:** Share one entry with a password-protected link; leave an emergency-access plan.
+- **🔐 Local by default:** Vault data stays on your device. Optional encrypted Cloud Backup is off by default. No analytics.
+
+> Site Lock, Fireproof sites, Password Guard on untrusted pages, Emergency Burn and Focus Mode belong to **Privacy Shield**, not to the Password Manager.
 
 </details>
 
@@ -71,7 +74,7 @@ Most ad blockers stop at blocking ads. **BABASITARAM PRO** is a complete privacy
 <summary><b>🛡️ Ad & Tracker Blocking</b></summary>
 
 - **Filter lists:** EasyList, EasyPrivacy, uBO Annoyances
-- Syncs filter lists automatically (on start-up and on a timer; interval: TBD by developer)
+- Syncs filter lists automatically (on start-up and on a timer)
 - Blocks YouTube pre-roll, mid-roll, and banner ads
 - Custom element picker — point-and-click to block any element
 - Custom CSS selector rules per site
@@ -120,7 +123,7 @@ Most ad blockers stop at blocking ads. **BABASITARAM PRO** is a complete privacy
 
 > ✅ = Full feature, free | ⚠️ = Partial or paid | ❌ = Not available
 
-**BABASITARAM PRO is the only free ecosystem that combines ad blocking, site locking, vault protection, emergency burn, focus mode, and a dedicated Android app in one place.**
+**BABASITARAM PRO combines ad blocking, site locking, vault protection, emergency burn, focus mode, and a dedicated Android app in one place.**
 
 ---
 
@@ -131,9 +134,14 @@ Download the latest release of BSR PRO Password Manager directly to your Android
 
 | Version | Downloads | File Size | Link |
 |---------|-----------|-----------|------|
-| **v1.0.0** | 500K+ | ~15 MB | **[⬇️ Download APK](https://github.com/ramhardamp/bsrpro/releases/download/V1.0.3/BSRPRO-PM-VAULT.apk)** |
+| **v1.0.32** | Free | 28,814,869 bytes | **[⬇️ Download APK (release page)](https://github.com/ramhardamp/bsrpro/releases/tag/v5.45.36)** |
 
-👉 **[📄 View Full Release Notes (v1.0.0)](https://github.com/ramhardamp/bsrpro/releases/tag/1.0.0)**
+SHA-256: `a4bbaf15c02e8e309a3a1704b9390da4d4d9970cc0879cc9c46b2b6ada7c0637`
+Signing certificate SHA-256: `ae8a15d51e0bfb7fdf34e4bcb5d7a9d03a8662aad22ca56566779ebca3899feb`
+
+👉 **[📄 View Full Release Notes (v1.0.32)](https://github.com/ramhardamp/bsrpro/releases/tag/v5.45.36)**
+
+Extension ZIPs for manual install (release assets): `BSRPRO-Chrome-5.45.36-dropfix.zip` (709,933 bytes, SHA-256 `6156ef62…1543`) and `BSRPRO-Firefox-5.45.36-dropfix.zip` (709,279 bytes, SHA-256 `42fb5971…e36d`).
 
 ### 🔥 Firefox (AMO)
 1. Visit the Firefox Add-ons page: [Ultimate Privacy Shield](https://addons.mozilla.org/en-US/firefox/addon/ultimateprivacyshield/) or [Password Manager](https://addons.mozilla.org/en-US/firefox/addon/babasitaram-password-manager/)
@@ -148,7 +156,6 @@ Download the latest release of BSR PRO Password Manager directly to your Android
 5. Click **"Load unpacked"** and select the extracted folder.
 
 ### 🟦 Edge (Add-ons)
-1. Visit the Edge Add-ons page: [Ultimate Privacy Shield](https://microsoftedge.microsoft.com/addons/detail/0RDCK99NZNZ1)
 2. Click **"Get"**
 
 ---
@@ -157,7 +164,7 @@ Download the latest release of BSR PRO Password Manager directly to your Android
 
 <div align="center">
 
-**BABASITARAM PRO is, and always will be, 100% free.**
+**BABASITARAM PRO is free to use.**
 No paywalls, no locked features, no "premium tier" upsell — everything in the feature list above is yours for free, forever.
 
 If it's saving you from ads, protecting your privacy, or you just want to help keep it alive and actively maintained, buying the developer a coffee is a genuinely appreciated (and entirely optional) way to say thanks. 🙏
@@ -177,9 +184,8 @@ If it's saving you from ads, protecting your privacy, or you just want to help k
 Get it straight from your browser's store or GitHub:
 
 🔥 **[Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/ultimateprivacyshield/)**
-🟦 **[Edge Add-ons](https://microsoftedge.microsoft.com/addons/detail/0RDCK99NZNZ1)**
 🐙 **[GitHub Releases](https://github.com/ramhardamp/bsrpro/releases)**
-📱 **[Download Android APK](https://github.com/ramhardamp/bsrpro/releases/download/V1.0.3/BSRPRO-PM-VAULT.apk)**
+📱 **[Download Android APK (release page)](https://github.com/ramhardamp/bsrpro/releases/tag/v5.45.36)**
 
 
 
@@ -207,50 +213,32 @@ Filter-list upkeep, bug fixes, and new features all take real time. If you'd lik
 - Website: `index.html`, `privacy.html`, `terms.html`, `404.html`, `manifest.json`, `sitemap.xml`, `robots.txt`, `llms.txt`
 - Documentation: `SECURITY.md`, `PRIVACY.md`, `CHANGELOG.md`, `Fix.md`
 - Tools: `scripts/release-checksums.sh` (SHA-256 and signing fingerprint of a release), `scripts/validate-site.sh` (checks this website)
-- Source code: kept in a private repository
+- Source code: the Privacy Shield 9.7.7 extension source is in `src/`. The Password Manager and Android sources are **not** in this public repository, so those products are not open source.
 
 ---
 
 ## 🔐 Privacy & Security
 
-- **Local-first (Privacy Shield, Password Manager).** The developer runs no server that receives your data; see privacy.html for the few network requests. Digital Khata uses Firebase and EmailJS.
-- **No analytics service found.** No analytics, crash-reporting or usage-statistics service was found in the Privacy Shield and Password Manager code reviewed (TBD by developer for other products).
-- **No account needed for Privacy Shield and Password Manager.** Their settings live in `chrome.storage.local` on your device. Digital Khata needs an account.
-- **Breach check** behavior depends on the version (email-based Breach Alert with your own API key in older versions; hash-prefix check in the Password Manager). Per-version details: TBD by developer.
+- **Local-first (Privacy Shield, Password Manager).** Vault data stays on your device. The optional Cloud Backup is off by default; when on, it stores the encrypted vault and readable metadata on Supabase. Digital Khata uses Firebase and EmailJS.
+- **No analytics service found.** No analytics, crash-reporting or usage-statistics service was found in the Privacy Shield and Password Manager code reviewed. Digital Khata was not fully reviewed.
+- **No account needed for Privacy Shield and Password Manager**, unless you turn on Cloud Backup (email one-time code). Digital Khata needs an account.
+- **Breach check:** the Password Manager sends only the first 5 characters of the SHA-1 hash of a password to `api.pwnedpasswords.com/range/`. Privacy Shield's Breach button opens haveibeenpwned.com as a website.
 
 ---
 
 ## 🤝 Contributing
 
-Source code is kept in a private repository; this repository holds the website, documentation and release downloads. See [CONTRIBUTING.md](CONTRIBUTING.md) for how to report bugs and the terms for code contributions.
+This repository holds the website, documentation, release downloads and the Privacy Shield extension source (`src/`). The Password Manager and Android sources are not published here. See [CONTRIBUTING.md](CONTRIBUTING.md) for how to report bugs and the terms for code contributions.
 
 📋 Changelog
 See CHANGELOG.md for the full history.
 
-Privacy Shield current build: 9.7.7 (developer build record; release tag TBD by developer). Other products: version TBD by developer. CHANGELOG.md has the history of Privacy Shield 9.6.13 – 9.7.7 and 9.2.4 and earlier; 9.2.5 – 9.6.12 is not documented (TBD by developer).
-
-Split background into background-chrome.js + background-firefox.js (AMO static scan compliance)
-
-Removed all innerHTML assignments — full DOM builder API (el(), replaceContent(), emptyMsg())
-
-safeSendMessage() wrapper on all 41+ message calls (context invalidated guard + lastError)
-
-Import handler: graceful empty/invalid JSON handling, explicit error messages
-
-Fireproof banner: addEventListener fix on checkbox + close button
-
-strict_min_version: 142.0 for data_collection_permissions support on AMO
-
-Zero AMO/Chrome Store automated scanner flags
-
-v1.0.0 (Android App)
-
-Initial release of BSR PRO Password Manager for Android.
+Privacy Shield current build: 9.7.7 (developer build record). Password Manager extension: 5.45.36. Android app: 1.0.32 (versionCode 65). CHANGELOG.md has the history of Privacy Shield 9.6.13 – 9.7.7 and 9.2.4 and earlier; 9.2.5 – 9.6.12 is not documented.
 
 📄 License
 Proprietary — All Rights Reserved. See [LICENSE](LICENSE).
 
-Last updated: 25 October 2026 · Version: TBD by developer
+Last updated: 23 December 2026 · Versions: Android app 1.0.32 · Password Manager extension 5.45.36 · Privacy Shield 9.7.7
 
 🙏 Acknowledgements
 EasyList — ad filter list
